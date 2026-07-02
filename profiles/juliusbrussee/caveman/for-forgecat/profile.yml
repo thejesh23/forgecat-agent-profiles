@@ -21,6 +21,11 @@ keywords:
 - communication
 - brevity
 - token-efficiency
+instructions:
+  operatingRef: agentsMd
+references:
+- id: agentsMd
+  path: AGENTS.md
 skills:
 - name: caveman
   path: skills/caveman/SKILL.md

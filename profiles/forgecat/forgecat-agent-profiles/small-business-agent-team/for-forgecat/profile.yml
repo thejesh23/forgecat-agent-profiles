@@ -18,6 +18,11 @@ compatibility:
   models:
     recommended: []
     minimum: []
+instructions:
+  operatingRef: agentsMd
+references:
+  - id: agentsMd
+    path: AGENTS.md
 agents:
 - name: smb-chief-of-staff
   path: agents/smb-chief-of-staff.md
@@ -43,10 +48,6 @@ agents:
   description: >-
     People and legal operator for hiring packets, job posts, interview guides, offer letter templates, contract review, and
     redline workflows.
-rules:
-- name: small-business-agent-orchestration
-  path: AGENTS.md
-  description: Central orchestration rules for the Small Business agent team.
 skills:
 - name: business-pulse
   path: skills/business-pulse/SKILL.md
